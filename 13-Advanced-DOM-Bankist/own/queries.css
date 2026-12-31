@@ -1,0 +1,399 @@
+/* 1 em = 16 px */
+
+/*********************************************************************/
+/* BELOW 1504 px (94 em) */
+/*********************************************************************/
+@media (max-width: 94em) {
+  /************************************************/
+  /* SECTION: FEATURES */
+  /************************************************/
+  .features-cards-container {
+    max-width: 110rem;
+  }
+
+  .feature-card-text-box {
+    padding: 2.4rem 4.8rem;
+  }
+}
+
+/*********************************************************************/
+/* BELOW 1344 px (84 em) */
+/*********************************************************************/
+@media (max-width: 84em) {
+  /************************************************/
+  /* SECTION: HERO */
+  /************************************************/
+  .hero {
+    max-width: 110rem;
+  }
+
+  .heading-primary {
+    font-size: 4rem;
+  }
+
+  .hero-description {
+    font-size: 1.9rem;
+  }
+
+  .hero-learn-more:link,
+  .hero-learn-more:visited {
+    font-size: 1.6rem;
+  }
+
+  /************************************************/
+  /* SECTION: FEATURES, OPERATIONS, TESTIMONIALS */
+  /************************************************/
+  .subheading {
+    font-size: 1.6rem;
+  }
+
+  .heading-secondary {
+    font-size: 3.3rem;
+  }
+}
+
+/*********************************************************************/
+/* BELOW 1136 px (71 em) */
+/*********************************************************************/
+@media (max-width: 71em) {
+  /************************************************/
+  /* GLOBAL RESET */
+  /************************************************/
+  html {
+    font-size: 56.25%;
+  }
+
+  /************************************************/
+  /* HEADER */
+  /************************************************/
+  .header {
+    padding: 0 2.4rem;
+  }
+
+  .main-nav-list {
+    gap: 3.2rem;
+  }
+}
+
+/*********************************************************************/
+/* BELOW 1024 px (64 em) */
+/*********************************************************************/
+@media (max-width: 64em) {
+  /************************************************/
+  /* SECTION: HERO */
+  /************************************************/
+  .hero {
+    text-align: center;
+    grid-template-columns: 1fr;
+    row-gap: 4.8rem;
+  }
+
+  .hero-img {
+    width: 50%;
+  }
+
+  /************************************************/
+  /* SECTION: FEATURES */
+  /************************************************/
+  .features-cards-container {
+    max-width: 90rem;
+  }
+
+  .feature-card-text-box {
+    padding: 0.8rem 1.6rem;
+  }
+
+  /************************************************/
+  /* SECTION: OPERATIONS */
+  /************************************************/
+  .operations-cards-container {
+    max-width: 90rem;
+  }
+
+  .operations-tag-container {
+    width: 80%;
+  }
+}
+
+/*********************************************************************/
+/* BELOW 832 px (52 em) */
+/*********************************************************************/
+@media (max-width: 52em) {
+  /************************************************/
+  /* GLOBAL RESET */
+  /************************************************/
+  html {
+    font-size: 50%;
+  }
+
+  /************************************************/
+  /* HEADER */
+  /************************************************/
+  /***********************/
+  /* HEADER > NAVIGATION */
+  /***********************/
+  body {
+    position: relative;
+  }
+
+  .main-nav {
+    z-index: 9998;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: fixed;
+    top: 0;
+    right: 0;
+
+    height: 100vh;
+    padding: 0 4.8rem;
+
+    color: white;
+    background-color: var(--color-gray-shade-0);
+    border-left: 1px solid var(--color-gray-tint-8);
+
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+
+    transition: all 300ms ease-in;
+  }
+
+  .nav-open .main-nav {
+    opacity: 100;
+    pointer-events: all;
+    visibility: visible;
+  }
+
+  .main-nav-list {
+    flex-direction: column;
+    gap: 4.8rem;
+  }
+
+  .main-nav-link:link,
+  .main-nav-link:visited {
+    color: var(--color-gray-tint-1);
+  }
+
+  .nav-cta:link,
+  .nav-cta:visited {
+    color: var(--color-gray-primary);
+  }
+
+  /***********************/
+  /* HEADER > MOBILE NAV */
+  /***********************/
+  .btn-mobile-nav {
+    display: block;
+    z-index: 9999;
+  }
+
+  .nav-open .btn-mobile-nav {
+    position: fixed;
+    top: 2.4rem;
+    right: 2.4rem;
+  }
+
+  .nav-open .icon-mobile-nav {
+    color: var(--color-gray-tint-1);
+  }
+
+  .nav-open .icon-mobile-nav[name='close-outline'] {
+    display: block;
+  }
+
+  .nav-open .icon-mobile-nav[name='menu-outline'] {
+    display: none;
+  }
+
+  /************************************************/
+  /* OPEN ACCOUNT MODAL WINDOW */
+  /************************************************/
+  .open-account-modal {
+    padding: 4.8rem 2.4rem;
+  }
+
+  .open-account-form {
+    grid-template-columns: 1fr;
+    row-gap: 1.6rem;
+  }
+
+  .form-input {
+    transform: translateY(-0.8rem);
+  }
+}
+
+/*********************************************************************/
+/* BELOW 736 px (46 em) */
+/*********************************************************************/
+@media (max-width: 46em) {
+  /************************************************/
+  /* SECTIONS */
+  /************************************************/
+  .heading-secondary {
+    padding: 0 2.4rem;
+  }
+  .subheading {
+    padding: 0 2.4rem;
+  }
+
+  /************************************************/
+  /* SECTION: FEATURES */
+  /************************************************/
+  .features-cards-container {
+    max-width: 60rem;
+    grid-template-columns: 1fr;
+    row-gap: 4.8rem;
+  }
+
+  .feature-card-img-box:nth-child(4) {
+    grid-row: 3;
+  }
+
+  .feature-card-text-box {
+    transform: translateY(-3.2rem);
+  }
+
+  /************************************************/
+  /* SECTION: OPERATIONS */
+  /************************************************/
+  .operations-cards-container {
+    margin: 10rem 4.8rem 0 4.8rem;
+    padding: 6.4rem 2.4rem;
+  }
+
+  .operations-tag-container {
+    width: 95%;
+    justify-content: space-between;
+  }
+
+  /************************************************/
+  /* SECTION: TESTIMONIALS */
+  /************************************************/
+  .testimonial-container {
+    margin: 0 4.8rem;
+  }
+
+  /************************************************/
+  /* FOOTER */
+  /************************************************/
+  .footer-nav-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 3.2rem;
+  }
+
+  .copyright-text {
+    margin: 0 2.4rem;
+    line-height: 1.6;
+  }
+}
+
+/*********************************************************************/
+/* BELOW 624 px (39 em) */
+/*********************************************************************/
+@media (max-width: 39em) {
+  /************************************************/
+  /* SECTION: OPERATIONS */
+  /************************************************/
+  .operations-tag-container {
+    width: 70%;
+    justify-content: space-around;
+  }
+
+  .operation-btn {
+    font-size: 1.9rem;
+  }
+
+  /************************************************/
+  /* OPEN ACCOUNT MODAL WINDOW */
+  /************************************************/
+  .open-account-modal {
+    width: 70%;
+  }
+}
+
+/*********************************************************************/
+/* BELOW 496 px (31 em) */
+/*********************************************************************/
+@media (max-width: 31em) {
+  /************************************************/
+  /* SECTION: HERO */
+  /************************************************/
+  .hero {
+    text-align: center;
+    grid-template-columns: 1fr;
+    row-gap: 4.8rem;
+  }
+
+  .heading-primary {
+    margin: 0 1.2rem 4.8rem 1.2rem;
+  }
+
+  .hero-img {
+    width: 80%;
+  }
+
+  /************************************************/
+  /* SECTION: FEATURES */
+  /************************************************/
+  .features-cards-container {
+    margin: 0 3.2rem;
+  }
+
+  /************************************************/
+  /* SECTION: OPERATIONS */
+  /************************************************/
+  .operations-cards-container {
+    grid-template-columns: 1fr;
+    padding: 6.4rem 3.2rem;
+  }
+
+  .operation-icon-container {
+    margin-bottom: 2.4rem;
+  }
+
+  .operation-description {
+    grid-column: 1;
+  }
+
+  .operations-tag-container {
+    width: 95%;
+  }
+
+  /************************************************/
+  /* SECTION: TESTIMONIALS */
+  /************************************************/
+  .testimonial-container {
+    padding: 0 3.2rem 0 0rem;
+    column-gap: 0.8rem;
+  }
+
+  .quote-container {
+    font-size: 16rem;
+  }
+
+  /************************************************/
+  /* SECTION: CTA */
+  /************************************************/
+  .btn--cta {
+    margin: 0 2.4rem;
+  }
+
+  /************************************************/
+  /* FOOTER */
+  /************************************************/
+  .footer-nav-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 3.2rem;
+  }
+
+  /************************************************/
+  /* OPEN ACCOUNT MODAL WINDOW */
+  /************************************************/
+  .open-account-form {
+    padding: 0;
+  }
+}

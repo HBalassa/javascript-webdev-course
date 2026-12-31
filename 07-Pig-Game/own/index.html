@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pig Game</title>
+
+    <!-- STYLES -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="section section--0 section--active">
+        <h2 class="player-name">Player 1</h2>
+        <p class="player-score" id="player-score--0">0</p>
+        <div class="current-container">
+          <p class="current-text">current</p>
+          <p class="current-score" id="current-score--0">0</p>
+        </div>
+      </section>
+
+      <section class="section section--1">
+        <h2 class="player-name">Player 2</h2>
+        <p class="player-score" id="player-score--1">0</p>
+        <div class="current-container">
+          <p class="current-text">current</p>
+          <p class="current-score" id="current-score--1">0</p>
+        </div>
+      </section>
+
+      <button class="btn btn--new-game">🔃 New game</button>
+      <button class="btn btn--roll-dice">🎲 Roll dice</button>
+      <button class="btn btn--hold">📥 Hold</button>
+      <div class="img-container">
+        <img class="img-dice" src="img/dice-1.png" alt="Dice showing 1" />
+      </div>
+
+      <script src="script.js"></script>
+    </main>
+  </body>
+</html>

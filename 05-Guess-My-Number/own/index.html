@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess my number!</title>
+
+    <!-- STYLES -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="top-container">
+        <button class="btn btn--again">Again!</button>
+        <p class="number-range-text">(Between 1 and 20)</p>
+      </div>
+      <h1 class="heading-primary">Guess My Number!</h1>
+      <div class="number-container"><span class="number">?</span></div>
+    </header>
+
+    <main class="main">
+      <section class="section">
+        <input type="number" class="input-number" max="20" min="0" value="0" />
+        <button class="btn btn--check">Check!</button>
+      </section>
+      <section class="section">
+        <div class="scores-text-container">
+          <p class="message-text">Start guessing...</p>
+          <p class="score-text">
+            💯 Score: <span class="score-value">20</span>
+          </p>
+          <p class="highsscore-text">
+            🥇 Highscore: <span class="highscore-value">0</span>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

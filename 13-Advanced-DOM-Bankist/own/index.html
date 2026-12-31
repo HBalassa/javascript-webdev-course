@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bankist | When banking meets minimalist</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" href="img/icon.png"></link>
+
+    <!-- STYLES -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="queries.css" />
+
+    <!-- FONT -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <a href="#">
+        <img src="img/logo.png" alt="Bankist logo" class="logo-img" />
+      </a>
+      <nav class="main-nav">
+        <ul class="main-nav-list">
+          <li>
+            <a href="#section-features" class="main-nav-link">Features</a>
+          </li>
+          <li>
+            <a href="#section-operations" class="main-nav-link">Operations</a>
+          </li>
+          <li>
+            <a href="#section-testimonials" class="main-nav-link"
+              >Testimonials</a
+            >
+          </li>
+          <li><a href="#" class="main-nav-link nav-cta btn--open-modal">Open account</a></li>
+        </ul>
+      </nav>
+
+      <!-- FOR MOBILE DEVICES -->
+      <button class="btn-mobile-nav">
+        <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+        <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+      </button>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- SECTION: HERO -->
+      <section class="section-hero" id="section-hero">
+        <div class="hero">
+          <div class="hero-text-box">
+            <h1 class="heading-primary">
+              When <span class="highlight">banking</span> meets
+              <span class="highlight">minimalist</span>
+            </h1>
+            <p class="hero-description">
+              A simpler banking experience for a simpler life
+            </p>
+            <a href="#section-features" class="hero-learn-more"
+              >Learn more &darr;</a
+            >
+          </div>
+          <div class="hero-img-box">
+            <img
+              src="img/hero.png"
+              alt="Image of a keyboard, US dollar and a flower"
+              class="hero-img"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: FEATURES -->
+      <section class="section-features" id="section-features">
+        <div class="heading-container">
+          <span class="subheading">Features</span>
+          <h2 class="heading-secondary">
+            Everything you need in a modern bank and more.
+          </h2>
+        </div>
+
+        <div class="features-cards-container">
+          <!-- FEATURE 1 -->
+          <div class="feature-card-img-box">
+            <img
+              src="img/digital.jpg"
+              alt="A MacBook in a desk with the Bankist app opened on the screen."
+              class="feature-img"
+            />
+          </div>
+          <div class="feature-card-text-box">
+            <div class="feature-icon-container">
+              <svg class="feature-icon">
+                <use xlink:href="img/icons.svg#icon-monitor"></use>
+              </svg>
+            </div>
+            <h5 class="feature-heading">100% digital bank</h5>
+            <p class="feature-description">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde
+              alias sint quos? Accusantium a fugiat porro reiciendis saepe
+              quibusdam debitis ducimus.
+            </p>
+          </div>
+
+          <!-- FEATURE 2 -->
+          <div class="feature-card-text-box">
+            <div class="feature-icon-container">
+              <svg class="feature-icon">
+                <use xlink:href="img/icons.svg#icon-trending-up"></use>
+              </svg>
+            </div>
+            <h5 class="feature-heading">Whatch your money grow</h5>
+            <p class="feature-description">
+              Nesciunt quos autem dolorum voluptates cum dolores dicta fuga
+              inventore ab? Nulla incidunt eius numquam sequi iste pariatur
+              quibusdam!
+            </p>
+          </div>
+          <div class="feature-card-img-box">
+            <img
+              src="img/grow.jpg"
+              alt="A plant in a vase with water on a table."
+              class="feature-img"
+            />
+          </div>
+
+          <!-- FEATURE 3 -->
+          <div class="feature-card-img-box">
+            <img
+              src="img/card.jpg"
+              alt="A white credit card with the Bankist logo on it."
+              class="feature-img"
+            />
+          </div>
+          <div class="feature-card-text-box">
+            <div class="feature-icon-container">
+              <svg class="feature-icon">
+                <use xlink:href="img/icons.svg#icon-credit-card"></use>
+              </svg>
+            </div>
+            <h5 class="feature-heading">Free debit card included</h5>
+            <p class="feature-description">
+              Quasi, fugit in cumque cupiditate reprehenderit debitis animi enim
+              eveniet consequatur odit quam quos possimus assumenda dicta fuga
+              inventore ab.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: OPERATIONS -->
+      <section class="section-operations" id="section-operations">
+        <div class="heading-container">
+          <span class="subheading">Operations</span>
+          <h2 class="heading-secondary">
+            Everything as simple as possible, but no simpler.
+          </h2>
+        </div>
+
+        <div class="operations-cards-container">
+          <div class="operations-tag-container">
+            <button
+              class="operation-btn operation-btn--1 operation-btn--active"
+            >
+              <span>01</span> Instant Transfers
+            </button>
+            <button class="operation-btn operation-btn--2">
+              <span>02</span> Instant Loans
+            </button>
+            <button class="operation-btn operation-btn--3">
+              <span>03</span> Instant Closing
+            </button>
+          </div>
+          <div class="operation-icon-container">
+            <svg class="operation-icon">
+              <use xlink:href="img/icons.svg#icon-upload"></use>
+            </svg>
+          </div>
+          <h5 class="operation-heading">
+            Transfer money to anyone, instantly! No fees, no BS.
+          </h5>
+          <p class="operation-description">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION: TESTIMONIALS -->
+      <section class="section-testimonials" id="section-testimonials">
+        <div class="heading-container">
+          <span class="subheading">Not sure yet?</span>
+          <h2 class="heading-secondary">
+            Millions of Bankists are already making their lifes simpler.
+          </h2>
+        </div>
+
+        <div class="testimonial-container">
+          <div class="quote-container">&ldquo;</div>
+          <div class="testimonial-text-box">
+            <h5 class="testimonial-title">Best financial decision ever!</h5>
+            <blockquote class="testimonial-description">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Accusantium quas quisquam non? Quas voluptate nulla minima
+              deleniti optio ullam nesciunt, numquam corporis et asperiores
+              laboriosam sunt, praesentium suscipit blanditiis. Necessitatibus
+              id alias reiciendis, perferendis facere pariatur dolore veniam
+              autem esse non voluptatem saepe provident nihil molestiae.
+            </blockquote>
+            <div class="testimonial-img-box">
+              <img
+                class="testimonial-user-img"
+                src="img/user-1.jpg"
+                alt="The profile picture of a user"
+              />
+              <div class="testimonial-author">
+                <h6 class="testimonial-user-name">Aarav Lynn</h6>
+                <p class="testimonial-user-location">San Francisco, USA</p>
+              </div>
+            </div>
+          </div>
+          <button class="arrow-btn arrow-btn--left">&larr;</button>
+          <button class="arrow-btn arrow-btn--right">&rarr;</button>
+          <div class="circle-btn-container">
+            <button class="circle-btn circle-btn--active"></button>
+            <button class="circle-btn"></button>
+            <button class="circle-btn"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: CTA -->
+      <section class="section-cta" id="section-cta">
+        <div class="heading-container heading-container--cta">
+          <h2 class="heading-secondary heading-secondary--cta">
+            The best day to join Bankist was one year ago. The second best is
+            today!
+          </h2>
+          <button class="btn--cta btn--open-modal">Open your free account today!</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <nav class="footer-nav">
+          <ul class="footer-nav-list">
+            <li><a href="#" class="footer-nav-link">About</a></li>
+            <li><a href="#" class="footer-nav-link">Pricing</a></li>
+            <li><a href="#" class="footer-nav-link">Terms of Use</a></li>
+            <li><a href="#" class="footer-nav-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-nav-link">Careers</a></li>
+            <li><a href="#" class="footer-nav-link">Blog</a></li>
+            <li><a href="#" class="footer-nav-link">Contact Us</a></li>
+          </ul>
+        </nav>
+        <div class="footer-icon">
+          <img
+            src="img/icon.png"
+            alt="Icon of the bankist app"
+            class="footer-icon-img"
+          />
+        </div>
+        <p class="copyright-text">
+          &copy; Copyright by <span>Jonas Schmedtmann.</span> Use for learning
+          or your portfolio. Don't use to teach. Don't claim as your own
+          product.
+        </p>
+      </div>
+    </footer>
+
+    <!-- OPEN ACCOUNT MODAL WINDOW --> 
+    <div class="open-account-modal hidden">
+      <button class="btn--modal-close">&times;</button>
+      <h1 class="modal-heading">Open your bank account in just <span class="highlight">5 minutes</span></h1>
+      <form class="open-account-form" action="">
+        <label class="form-label" for="first-name" >First Name</label>
+        <input class="form-input" id="first-name" type="text" name="first-name" required>
+        <label class="form-label" for="last-name">Last Name</label>
+        <input class="form-input" id="last-name" type="text" name="last-name" required>
+        <label class="form-label" for="email">Email Address</label>
+        <input class="form-input" id="email" type="email" name="email">
+        <button class="btn--submit" type="submit">Next step &rarr;</button>
+      </form>
+    </div>
+    <div class="overlay hidden"></div>
+
+    <!-- SCRIPT -->
+    <script src="changeOperationButtontext.js"></script>
+    <script src="mobileNavigation.js"></script>
+    <script src="stickyHeader.js"></script>
+    <script src="openAccountModal.js"></script>
+
+    <!-- IONICON -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>

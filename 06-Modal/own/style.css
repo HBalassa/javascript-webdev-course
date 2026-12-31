@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1;
+  font-weight: 400;
+  color: #333;
+
+  height: 100vh;
+  background-image: linear-gradient(to top left, #28b487, #7dd56f);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  position: relative;
+}
+
+.btn {
+  font-family: sans-serif;
+  color: #333;
+  background-color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.btn--show {
+  font-size: 2rem;
+  font-weight: 600;
+  padding: 1.75rem 3.5rem;
+  margin: 5rem 2rem;
+  border-radius: 100px;
+}
+
+.btn--show:hover {
+  background-color: #eee;
+}
+
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  background-color: #fff;
+
+  padding: 6rem;
+  border-radius: 4px;
+
+  width: 70%;
+
+  z-index: 10;
+}
+
+.btn--modal-close {
+  position: absolute;
+  top: 1.2rem;
+  right: 2.4rem;
+  font-size: 4.5rem;
+  font-weight: 500;
+}
+
+.modal-heading {
+  font-size: 2.4rem;
+  margin-bottom: 2.4rem;
+}
+
+.modal-text {
+  font-size: 1.8rem;
+  line-height: 1.6;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(3px);
+  z-index: 5;
+}
+
+.hidden {
+  display: none;
+}
